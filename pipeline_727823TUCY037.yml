@@ -1,0 +1,11 @@
+project_name: SSLAnalyzer_727823TUCY037
+
+stages:
+  - name: setup
+    script: python3 setup_lab.py
+
+  - name: run
+    script: python3 run_tool.py
+
+  - name: analyze
+    script: python3 analyze_results.py
